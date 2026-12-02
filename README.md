@@ -5,7 +5,7 @@
 **Бесплатный торговый терминал в стиле TradingView для Windows**<br>
 *A free TradingView-style trading terminal for Windows*
 
-<a href="https://fazo-terminal.pages.dev"><img src="https://github.com/fazo-terminal/.github/raw/main/profile/fazo.jpg" alt="Fazo" width="100%"></a>
+<a href="https://fazo-terminal.pages.dev"><img src="https://github.com/fazo-terminal/.github/raw/main/profile/fazo-glow.jpg" alt="Fazo" width="100%"></a>
 
 [**Сайт**](https://fazo-terminal.pages.dev) · [**Скачать**](https://github.com/drolimjon/fazo-releases/releases/latest) · [**Fazo Mobile**](https://fazo-mobile.pages.dev) · [**Поддержать проект ☕**](https://fazo-terminal.pages.dev/support/)
 
